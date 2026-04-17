@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0c] text-[#e2e8f0] font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .bento-card {
+    @apply bg-[#121214] border border-[#2d2d30] rounded-[20px] p-6 transition-all duration-300 hover:border-[#3b82f6];
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#3b82f6] to-[#60a5fa];
+  }
+  
+  /* Status pulse from the theme */
+  .status-pill {
+    @apply inline-flex items-center gap-2 px-3 py-1 bg-green-500/10 text-green-500 rounded-full text-xs font-semibold w-fit;
+  }
+  
+  .pulse {
+    @apply w-2 h-2 bg-green-500 rounded-full animate-pulse;
+  }
+}
+
